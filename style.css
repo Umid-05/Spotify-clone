@@ -380,61 +380,243 @@ body {
     cursor: pointer;
     height: 5px;
 }
+/* Responsive layout */
+@media (max-width: 1000px) {
+    .navbar {
+        gap: 12px;
+        padding: 0 16px;
+    }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* 
-/* Responsive Design */
-/* @media (max-width: 1000px) {
     .links {
         display: none;
+    }
+
+    .body-left {
+        width: 24vw;
+    }
+
+    .body-right {
+        width: calc(76vw - 10px);
+    }
+
+    .card-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 4px;
+    }
+
+    .card {
+        width: auto;
+        min-width: 0;
     }
 }
 
 @media (max-width: 700px) {
     .navbar {
-        padding: 0 12px;
+        height: auto;
+        min-height: 64px;
+        padding: 8px 12px;
         gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 34px;
+        height: 34px;
+    }
+
+    .nav-middle {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .home {
+        flex: 0 0 42px;
+        width: 42px;
+        height: 42px;
     }
 
     .searchbar {
-        width: 220px;
+        width: auto;
+        min-width: 0;
+        flex: 1;
+        height: 42px;
+        gap: 8px;
+        padding: 0 10px;
     }
 
-    .nav-icon,
+    .nav-right {
+        gap: 10px;
+    }
+
+    .divider,
     .install,
     .signup {
         display: none;
     }
-}
 
-@media (max-width: 450px) {
-    .searchbar {
-        width: 150px;
+    .login {
+        padding: 11px 18px;
     }
 
-    .browse {
+    .body-left {
+        display: none;
+    }
+
+    .body-right {
+        width: calc(100% - 20px);
+        max-height: calc(100dvh - 84px);
+        margin: 10px;
+        padding: 14px;
+    }
+
+    .body-right h2 {
+        font-size: 22px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+        gap: 2px;
+    }
+
+    .card {
+        margin: 10px 2px;
+        padding: 6px;
+    }
+
+    .card h4 {
+        font-size: 14px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+
+    .playbar {
+        min-height: 88px;
+        height: auto;
+        padding: 8px 4px 14px;
+    }
+
+    .abovebar {
+        margin: 0;
+        min-height: 54px;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .songinfo {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        padding: 0 4px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 13px;
+    }
+
+    .playbutton {
+        gap: 4px;
+        flex-shrink: 0;
+    }
+
+    .playbutton img {
+        width: 30px;
+        height: 30px;
+        margin: 0;
+    }
+
+    .timevol {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 5px;
+    }
+
+    .songtime {
+        width: auto;
+        padding: 0;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .volume {
+        gap: 5px;
+    }
+
+    .volume img {
+        width: 18px;
+    }
+
+    .range input {
+        width: 55px;
+    }
+
+    .line {
+        top: auto;
+        bottom: 6px;
+        width: calc(100% - 8px);
+    }
+
+    .circle {
+        top: auto;
+        bottom: 2px;
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar {
+        padding: 8px;
+        gap: 8px;
+    }
+
+    .logo-container {
+        display: none;
+    }
+
+    .searchbar {
+        gap: 6px;
+        padding: 0 8px;
+    }
+
+    .searchbar img {
+        width: 19px;
+        height: 19px;
+    }
+
+    .browse,
+    .searchbar img:last-child {
         display: none;
     }
 
     .login {
-        padding: 12px 18px;
+        padding: 10px 14px;
+        font-size: 12px;
     }
-} */ 
+
+    .body-right {
+        width: calc(100% - 12px);
+        margin: 6px;
+        padding: 12px 8px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .abovebar {
+        flex-wrap: wrap;
+    }
+
+    .songinfo {
+        flex-basis: 35%;
+    }
+
+    .timevol {
+        flex-direction: row;
+        flex: 1 1 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 4px;
+    }
+}
